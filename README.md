@@ -59,12 +59,15 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="616" height="427" alt="image" src="https://github.com/user-attachments/assets/f6ab43cb-e02e-4d70-a6c2-f0534e85837c" />
 
 # CALCULATION
+<img width="701" height="630" alt="image" src="https://github.com/user-attachments/assets/0b2ecf39-a38d-42bb-b5c8-c047c6880b90" />
 
 # MODEL GRAPH 
+<img width="852" height="630" alt="image" src="https://github.com/user-attachments/assets/8debdc3c-3a8e-4c16-9a70-3b422f4924c1" />
 
 # RESULT
-
+Thus, the AM signal is successfully generated using Scilab.
 
 
